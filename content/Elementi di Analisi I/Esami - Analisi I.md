@@ -1,0 +1,16 @@
+---
+title: "Esami"
+---
+
+[Originale su Notion](https://app.notion.com/p/3e2479f394d480f5a0c1ee3ea044330b)
+
+- DOMINIO E ASINTOTI (3)
+- RETTE TANGENTI
+- LIMITI
+- INVERTIBILITA’
+- CONCAVITA’
+- MASSIMO E MINIMO (3)
+- DOMINIO E ASINTOTI DERIVATA
+- DOMINIO E ESTREMI
+- CONTINUITA’ E DERIVABILITA’ PARAMETRI (4)
+- Successioni

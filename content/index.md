@@ -1,0 +1,60 @@
+---
+title: "Università"
+---
+
+[Originale su Notion](https://app.notion.com/p/3b1479f394d48014af21e357ce9b525f)
+
+> 🎓 **Informatica** · 27 CFU su 180 · media ponderata 24,67
+
+## 📅 Prossime date
+
+| Quando | Materia | Cosa |
+| --- | --- | --- |
+| **mar 15/12** | [[Interazione e Multimedia]] | Itinere, fino agli operatori puntuali |
+| **gio 17/12** | [[Elementi di Analisi I]] | Esame |
+| **ven 18/12** | [[Strutture Discrete]] | Esame |
+| **mar 22/12** | [[Basi di Dati]] | Itinere |
+
+## 📚 Materie
+
+> 📘 **Secondo anno**
+>
+> - [[Algoritmi]] · 9 CFU
+> - [[Interazione e Multimedia]] · 9 CFU
+>   - [[Laboratorio (Processing)]]
+> - [[Basi di Dati]] · 9 CFU
+> - [[Elementi di Analisi II]] · 6 CFU
+> - Reti di Calcolatori
+
+> 📗 **Primo anno – da dare**
+>
+> - [[Elementi di Analisi I]] · 6 CFU
+> - [[Strutture Discrete]] · 6 CFU
+> - [[Algebra Lineare e Geometria]] · 6 CFU
+> - [[Fondamenti Di Informatica]] · 9 CFU
+
+> ✅ **Primo anno – superati**
+>
+> - [[Programmazione I]] · 9 CFU · **20**
+> - [[Architettura]] · 9 CFU · **27**
+> - [[Programmazione II]] · 9 CFU · **27**
+
+## 📝 Note
+
+- [[Note]]
+
+## 🗂️ Esami
+
+| Materia | Stato | Data | Voto |
+| --- | --- | --- | --- |
+| Interazione e Multimedia | In corso | 2026-12-15 |  |
+| [[Basi di Dati]] | In corso | 2026-12-22 |  |
+| [[Algoritmi]] | In corso |  |  |
+| [[Elementi di Analisi II]] | In corso |  |  |
+| [[Elementi di Analisi I]] | Non iniziato | 2026-12-17 |  |
+| [[Strutture Discrete]] | Non iniziato | 2026-12-18 |  |
+| [[Algebra Lineare e Geometria]] | Non iniziato | 2026-12-22 |  |
+| [[Fondamenti Di Informatica]] | Non iniziato |  |  |
+| [[Programmazione I]] | Fatto | 2026-02-03 | 20 |
+| [[Architettura]] | Fatto | 2026-02-27 | 27 |
+| [[Programmazione II]] | Fatto | 2026-06-30 | 27 |
