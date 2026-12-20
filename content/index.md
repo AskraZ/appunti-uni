@@ -23,14 +23,19 @@ title: "Università"
 > - [[Interazione e Multimedia]] · 9 CFU
 >   - [[Laboratorio (Processing)]]
 > - [[Basi di Dati]] · 9 CFU
+>   - [[Basi di Dati (manuale)]]
 > - [[Elementi di Analisi II]] · 6 CFU
+>   - [[Analisi 2]] · [[Tips integrali]] · [[Equazioni Differenziali]]
 > - Reti di Calcolatori
 
 > 📗 **Primo anno – da dare**
 >
 > - [[Elementi di Analisi I]] · 6 CFU
+>   - [[Analisi 1]] · [[Esame - cosa serve]]
 > - [[Strutture Discrete]] · 6 CFU
+>   - [[SD1 - Logica, Insiemi e Relazioni]] · [[SD2 - Teoria dei Numeri]] · [[SD3 - Combinatoria e Probabilità]] · [[SD4 - Grafi e Alberi]]
 > - [[Algebra Lineare e Geometria]] · 6 CFU
+>   - [[Algebra Lineare]]
 > - [[Fondamenti Di Informatica]] · 9 CFU
 
 > ✅ **Primo anno – superati**

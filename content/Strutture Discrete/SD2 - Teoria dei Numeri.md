@@ -6,7 +6,7 @@ title: "SD2 - Teoria dei Numeri"
 
 Fonte: slide del prof. Cutello, `02_Parte2.pdf` (175 slide). Il numero tra parentesi, es. (s. 53), è la slide.
 
-Parti: SD1 - Logica, Insiemi e Relazioni · **2. Teoria dei Numeri** · SD3 - Combinatoria e Probabilità · SD4 - Grafi e Alberi
+Parti: SD1 - Logica, Insiemi e Relazioni · **2. Teoria dei Numeri** · SD3 - Combinatoria e Probabilità · [[SD4 - Grafi e Alberi]]
 
 Definizioni ed enunciati nei riquadri sono **con le parole del professore**. Da questa parte escono la **terza e la quarta domanda**: di solito un calcolo modulare e una dimostrazione breve. Conteggi come spiegato in SD1: 38 compiti in 20 appelli.
 

@@ -6,7 +6,7 @@ title: "SD1 - Logica, Insiemi e Relazioni"
 
 Fonte: slide del prof. Cutello, `01_Parte1.pdf` (129 slide). Il numero tra parentesi, es. (s. 22), è la slide.
 
-Parti: **1. Logica, Insiemi e Relazioni** · SD2 - Teoria dei Numeri · SD3 - Combinatoria e Probabilità · SD4 - Grafi e Alberi
+Parti: **1. Logica, Insiemi e Relazioni** · SD2 - Teoria dei Numeri · SD3 - Combinatoria e Probabilità · [[SD4 - Grafi e Alberi]]
 
 Definizioni ed enunciati nei riquadri sono **con le parole del professore**. Da questa parte escono le **prime due** domande di ogni compito.
 

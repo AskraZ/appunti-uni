@@ -6,7 +6,7 @@ title: "SD3 - Combinatoria e Probabilità"
 
 Fonte: slide del prof. Cutello, `03_Parte3.pdf` (111 slide). Il numero tra parentesi, es. (s. 32), è la slide.
 
-Parti: SD1 - Logica, Insiemi e Relazioni · SD2 - Teoria dei Numeri · **3. Combinatoria e Probabilità** · SD4 - Grafi e Alberi
+Parti: SD1 - Logica, Insiemi e Relazioni · SD2 - Teoria dei Numeri · **3. Combinatoria e Probabilità** · [[SD4 - Grafi e Alberi]]
 
 Definizioni ed enunciati nei riquadri sono **con le parole del professore**. Da questa parte escono la **quinta e la sesta domanda**: un conteggio (o un principio dei cassetti) e un esercizio di probabilità, presente in **35 compiti su 38**. Conteggi come spiegato in SD1: 38 compiti in 20 appelli.
 

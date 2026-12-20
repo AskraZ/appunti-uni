@@ -4,6 +4,8 @@ title: "Elementi di Analisi II"
 
 **Stato:** In corso · [Originale su Notion](https://app.notion.com/p/3f3479f394d480ebb80ed914676ae22c)
 
+> 📚 **Appunti completi:** [[Analisi 2]] · [[Tips integrali]] · [[Equazioni Differenziali]]
+
 # Integrali indefiniti
 
 > 📝 **Definizione**

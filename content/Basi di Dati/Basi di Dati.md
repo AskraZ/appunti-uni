@@ -4,6 +4,8 @@ title: "Basi di Dati"
 
 **Stato:** In corso · **Esame:** 2026-12-22 · [Originale su Notion](https://app.notion.com/p/3f3479f394d48023a4c8d1b17ea7fa0f)
 
+> 📚 **Versione manuale:** [[Basi di Dati (manuale)]]
+
 Canale di Comunicazione: moodle
 
 Esame: Prova Scritta + Progetto

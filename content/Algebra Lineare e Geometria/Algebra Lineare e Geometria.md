@@ -4,6 +4,8 @@ title: "Algebra Lineare e Geometria"
 
 **Stato:** Non iniziato · **Esame:** 2026-12-22 · [Originale su Notion](https://app.notion.com/p/3b1479f394d4801bbd8ae1c81e0fc13a)
 
+> 📚 **Appunti completi:** [[Algebra Lineare]]
+
 # Strutture algebriche
 
 Un'**operazione** su $A$ è una funzione $A\times A\to A$.

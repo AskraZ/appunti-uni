@@ -4,6 +4,8 @@ title: "Strutture Discrete"
 
 **Stato:** Non iniziato · **Esame:** 2026-12-18 · [Originale su Notion](https://app.notion.com/p/3b1479f394d480859d70c43855225a57)
 
+> 📚 **Parti:** [[SD1 - Logica, Insiemi e Relazioni]] · [[SD2 - Teoria dei Numeri]] · [[SD3 - Combinatoria e Probabilità]] · [[SD4 - Grafi e Alberi]]
+
 [[Strutture Discrete/immagini/Riassunto.pdf|Riassunto.pdf]]
 
 [[Strutture Discrete/immagini/Guida_Esercizi.pdf|Guida_Esercizi.pdf]]

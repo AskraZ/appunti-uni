@@ -4,6 +4,10 @@ title: "Elementi di Analisi I"
 
 **Stato:** Non iniziato · **Esame:** 2026-12-17 · [Originale su Notion](https://app.notion.com/p/3b1479f394d480548e3ef784e6ed912d)
 
+- [[Analisi 1]] (appunti completi)
+
+- [[Esame - cosa serve]]
+
 - [[TIPS ESERCIZI]]
 
 - [[Esami - Analisi I]]
