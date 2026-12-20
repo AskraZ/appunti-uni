@@ -462,7 +462,7 @@ $$
 
 ## 2.5 Diagrammi di Venn
 
-*\[Immagine: SD1-slide055.png\]*
+![[Strutture Discrete/immagini/SD1-slide055.png]]
 
 Dati $A,B,C$ il diagramma è formato da **8 regioni** (s. 56):
 

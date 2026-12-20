@@ -301,7 +301,7 @@ int euclide(int a,int b){
 }
 ```
 
-*\[Immagine: Screenshot 2026-12-09 alle 17.02.16.png\]*
+![[Strutture Discrete/immagini/Screenshot_2026-12-09_alle_17.02.16.png]]
 
 ### Numeri Primi
 

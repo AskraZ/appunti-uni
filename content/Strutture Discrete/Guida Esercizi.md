@@ -43,7 +43,7 @@ $$
 Data una formula generica trasformare in DNF o CNF (esempi in SD1, paragrafo 1.7)\
 **Esercizio:**\
 Data una formula dimostrare se è vera:\
-*\[Immagine: Pasted image 20241222101833.png\]*\
+![[Strutture Discrete/immagini/Pasted_image_20241222101833.png]]\
 Le colonne evidenziate sono uguali quindi l'equivalenza è stata dimostrata.\
 Di seguito una tabella con delle cose utili per le dimostrazioni di questo tipo:
 
@@ -198,7 +198,7 @@ Per poter fare l'inverso modulare dobbiamo prima verificare che i due numeri sia
 > $$
 
 **Esempio:**\
-*\[Immagine: Pasted image 20241222110302.png\]*
+![[Strutture Discrete/immagini/Pasted_image_20241222110302.png]]
 
 # Calcolo combinatorio (parte 3)
 
@@ -213,7 +213,7 @@ Per poter fare l'inverso modulare dobbiamo prima verificare che i due numeri sia
 ---
 
 **Disposizioni e combinazioni**\
-*\[Immagine: Pasted image 20241230170828.png\]*
+![[Strutture Discrete/immagini/Pasted_image_20241230170828.png]]
 
 ---
 

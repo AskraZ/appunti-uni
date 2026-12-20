@@ -69,7 +69,7 @@ $$
 \theta(g(n))=\{f(n)|\exists c_1,c_2,n_0>0:c_1g(n)\leq f(n) \leq c_2g(n), \forall n> n_0\}
 $$
 
-*\[Immagine: 954734A9-43E8-4DF0-907F-482EC13CD238 1.gif\]*
+![[Algoritmi/immagini/954734A9-43E8-4DF0-907F-482EC13CD238_1.gif]]
 
 **NOTAZIONE $O(g(n))$ — limite asintotico superiore**\
 Da un certo $n_0$ in poi, $f(n)$ non cresce più velocemente di $c\cdot g(n)$.
@@ -78,7 +78,7 @@ $$
 O(g(n))=\{f(n)|\exists c>0, n_0>0:0\leq f(n)\leq cg(n), \forall n>n_0\}
 $$
 
-*\[Immagine: 22E37816-145B-4F0A-97C9-70ECA8760203.gif\]*
+![[Algoritmi/immagini/22E37816-145B-4F0A-97C9-70ECA8760203.gif]]
 
 **NOTAZIONE $\Omega(g(n))$ — limite asintotico inferiore**\
 Da un certo $n_0$ in poi, $f(n)$ cresce almeno quanto $c\cdot g(n)$.
@@ -135,7 +135,7 @@ $$
 
 dove l'ultimo termine è il costo delle $a^{\log_b n}=n^{\log_b a}$ foglie.
 
-*\[Immagine: OIP.webp\]*
+![[Algoritmi/immagini/OIP.webp]]
 
 ### Metodo della sostituzione
 
@@ -383,7 +383,7 @@ Dato un nodo all'indice $i$:
 
 Esempio: il 4 è all'indice 2, quindi i suoi figli sono agli indici 4 e 5 (cioè 8 e 5) e suo padre all'indice 1 (cioè 2).
 
-*\[Immagine: image.png\]*
+![[Algoritmi/immagini/image.png]]
 
 Moltiplicare e dividere per 2 si può fare con gli shift, che sono più veloci:
 
@@ -526,7 +526,7 @@ void heapSort(){
 }
 ```
 
-*\[Immagine: heapsort\_heap\_reduce.webp\]*
+![[Algoritmi/immagini/heapsort_heap_reduce.webp]]
 
 **Complessità:** Build-Max-Heap costa $O(n)$, poi ci sono $n-1$ chiamate a Heapify da $O(\log n)$, quindi in totale $O(n\log n)$.\
 L'ordinamento è **in loco** (non usa array di appoggio) ma **non stabile** (elementi uguali possono cambiare ordine relativo).
@@ -543,7 +543,7 @@ Un albero di decisione è un albero binario pieno che rappresenta i confronti fr
 
 Abbiamo un generico array $A=[a_1,a_2,a_3]$.
 
-*\[Immagine: Screenshot 2026-11-01 115014.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-01_115014.png]]
 
 ### Teorema
 
@@ -622,7 +622,7 @@ void countingSort(int* A, int* B, int n){
 }
 ```
 
-*\[Immagine: 0805A74E-9140-46AF-8223-8404816175EA.jpeg\]*
+![[Algoritmi/immagini/0805A74E-9140-46AF-8223-8404816175EA.jpeg]]
 
 > ℹ️ Complessità Computazionale $\Theta (n+k)$
 >
@@ -768,7 +768,7 @@ $$
 cioè prende una chiave qualsiasi e restituisce un indice della tabella. L'elemento con chiave $k$ va in $T[h(k)]$.\
 La tabella ora occupa $m$ celle (con $m$ scelto da noi, circa quanti sono i dati) invece di $|U|$.
 
-*\[Immagine: image 6.png\]*
+![[Algoritmi/immagini/image_6.png]]
 
 ### Collisioni
 
@@ -806,7 +806,7 @@ $$
 > Con $m=12$: la chiave $100$ va nella cella $100\mod 12=4$ (perché $100=8\cdot12+4$).\
 > Il resto è sempre tra $0$ e $11$, quindi è sempre una cella valida.
 
-*\[Immagine: image 7.png\]*
+![[Algoritmi/immagini/image_7.png]]
 
 > ⚠️ Non scegliere $m$ potenza di 2
 >
@@ -957,7 +957,7 @@ Qui $h=n$, quindi cercare costa $O(n)$, come in una lista normale.
 
 **In parole semplici:** un albero è **bilanciato** se rimane "basso e largo" qualunque sia l'ordine degli inserimenti, cioè se la sua altezza resta $O(\log n)$. Così tutte le operazioni costano $O(\log n)$.
 
-*\[Immagine: Screenshot 2026-11-11 alle 13.07.56.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-11_alle_13.07.56.png]]
 
 Gli alberi rosso-neri sono BST che si **ribilanciano da soli** a ogni inserimento e cancellazione. Non sono perfettamente bilanciati, ma garantiscono che, detto $h'$ il cammino radice-foglia più corto e $h''$ il più lungo,
 
@@ -981,7 +981,7 @@ cioè nessun cammino è più lungo del doppio di un altro. Questo basta per aver
 4. I figli di un nodo rosso sono neri, cioè **non ci sono mai due rossi di fila**.
 5. Per ogni nodo, tutti i cammini che scendono da lui fino alle foglie hanno **lo stesso numero di nodi neri**.
 
-*\[Immagine: Screenshot 2026-11-11 alle 13.14.35.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-11_alle_13.14.35.png]]
 
 Le proprietà importanti sono la 4 e la 5, e insieme spiegano il bilanciamento:
 
@@ -1023,7 +1023,7 @@ I NIL sono foglie nere a tutti gli effetti, quindi conviene trattarli come nodi 
 
 Così si risparmia memoria e il codice può leggere il colore di un figlio senza controllare ogni volta se è `NULL`.
 
-*\[Immagine: Screenshot 2026-11-11 alle 13.34.53.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-11_alle_13.34.53.png]]
 
 ---
 
@@ -1072,7 +1072,7 @@ Inserimenti e cancellazioni possono violare le proprietà dei colori. Per sistem
 
 **In parole semplici:** una rotazione fa "salire" un figlio al posto del padre e fa "scendere" il padre, come una carrucola. L'albero cambia forma ma resta un BST valido, e costa $O(1)$ perché si spostano solo tre puntatori.
 
-*\[Immagine: Screenshot 2026-11-11 alle 13.49.56.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-11_alle_13.49.56.png]]
 
 ### Rotazione a sinistra (su $x$)
 
@@ -1102,7 +1102,7 @@ Il sottoalbero $b$ deve cambiare padre perché il posto a sinistra di $y$ ora è
 
 Il disegno è lo stesso letto da destra a sinistra.
 
-*\[Immagine: Screenshot 2026-11-11 alle 13.50.29.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-11_alle_13.50.29.png]]
 
 > ⚠️ **La rotazione non cambia i colori**
 >
@@ -1141,7 +1141,7 @@ Il nonno "passa" il suo nero ai due figli: $P$ e $U$ diventano neri, $G$ diventa
 
 Ora però $G$ è rosso e potrebbe avere un padre rosso: si **richiama il fix su $G$**.
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.13.37.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.13.37.png]]
 
 #### CASO 2: lo zio è nero e $z$ è "a zig-zag"
 
@@ -1156,7 +1156,7 @@ Si ruota $P$ (a sinistra) per raddrizzare il cammino. Ora il vecchio $P$ è sott
          z(R)                   P(R)  ← diventa il nuovo z → CASO 3
 ```
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.15.45.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.15.45.png]]
 
 #### CASO 3: lo zio è nero e $z$ è "in linea"
 
@@ -1171,7 +1171,7 @@ Si ruota $G$ (a destra) facendo salire $P$, poi si **scambiano i colori** di $P$
      z(R)                                     U(N)
 ```
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.17.11.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.17.11.png]]
 
 Alla fine del fix si colora sempre la radice di **nero**, nel caso il CASO 1 l'abbia resa rossa.
 
@@ -1271,7 +1271,7 @@ L'idea generale: se il fratello ha un rosso da "prestare", lo si usa per ricrear
 
 Il lato di $z$ guadagna il nero di $P$, quindi il debito è pagato. L'altro lato non cambia numero di neri, perché $e$ diventa nero al posto di $w$.
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.38.24.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.38.24.png]]
 
 **1B – il figlio esterno di $w$ è nero, ma quello interno è rosso**
 
@@ -1289,7 +1289,7 @@ Il lato di $z$ guadagna il nero di $P$, quindi il debito è pagato. L'altro lato
                                                  e(N)
 ```
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.41.08.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.41.08.png]]
 
 #### CASO 2: $w$ è nero e ha entrambi i figli neri
 
@@ -1309,7 +1309,7 @@ Il fratello non ha rossi da prestare. Si toglie un nero da **entrambi** i lati e
            (N)    (N)                  (N)    (N)
 ```
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.44.21.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.44.21.png]]
 
 #### CASO 3: $w$ è rosso
 
@@ -1353,7 +1353,7 @@ F(n):
 		return F(n-2)+F(n-1);
 ```
 
-*\[Immagine: Screenshot 2026-11-17 alle 09.52.13.png\]*
+![[Algoritmi/immagini/Screenshot_2026-11-17_alle_09.52.13.png]]
 
 > ⚠️ **Questa versione è esponenziale**
 >
@@ -1427,15 +1427,15 @@ De Broglie avanza l’ipotesi che la natura della materia e delle radiazioni non
 La superposizione quantistica è un principio fondamentale della meccanica quantistica.\
 Essa dice che due o più quantum states possono essere sommati e il quantum state risultante sarà valido.
 
-*\[Immagine: image 2.png\]*
+![[Algoritmi/immagini/image_2.png]]
 
-*\[Immagine: image 3.png\]*
+![[Algoritmi/immagini/image_3.png]]
 
 ### Quantum Entanglement
 
 Il quantum entanglement è un fenomeno che accade quando un gruppo di particelle sono generate, interagiscono o sono vicine nello spazio in modo tale che il quantum state di ogni particella non si può descrivere indipendentemente da quello delle altre, anche quando sono separate da grandi distanze.
 
-*\[Immagine: image 4.png\]*
+![[Algoritmi/immagini/image_4.png]]
 
 ---
 
@@ -1444,4 +1444,4 @@ Il quantum entanglement è un fenomeno che accade quando un gruppo di particelle
 La brutta notizia è che non è possibile osservare lo stato in cui si trova un qubit.\
 Tuttavia, possiamo misurarlo, ovvero eseguire un'operazione irreversibile che fa collassare il qubit in uno dei suoi stati base $|0\rangle$ o $|1\rangle$
 
-*\[Immagine: image 5.png\]*
+![[Algoritmi/immagini/image_5.png]]
