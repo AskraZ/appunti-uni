@@ -15,6 +15,15 @@ title: "Università"
 | **ven 18/12** | [[Strutture Discrete]] | Esame |
 | **mar 22/12** | [[Basi di Dati]] | Itinere |
 
+## 🗓️ Orario lezioni
+
+*Secondo anno · canale A-L · tutte in Aula 3*
+
+| | Lunedì | Martedì | Mercoledì | Giovedì | Venerdì |
+| --- | --- | --- | --- | --- | --- |
+| 1ª | **8–11** [[Algoritmi]] *Faro* | **8–10** [[Elementi di Analisi II]] *Naselli* | **8–10** [[Basi di Dati]] *Pulvirenti, Micale* | — | **8–11** [[Algoritmi]] *Faro* |
+| 2ª | **11–13** [[Basi di Dati]] *Pulvirenti, Micale* | **10–13** [[Interazione e Multimedia]] *Stanco, Guarnera* | **10–13** [[Elementi di Analisi II]] *Naselli* | **10–13** [[Interazione e Multimedia]] *Stanco, Guarnera* | **11–13** [[Basi di Dati]] *Pulvirenti, Micale* |
+
 ## 📚 Materie
 
 > 📘 **Secondo anno**
