@@ -615,8 +615,7 @@ non calcoliamo il tempo (o lo spazio) impiegato dall'algoritmo, ma come possono 
 
 ### O-grande
 
-$O(g(n))=\{f(n):\exists c,n_{0}>0:0\leq f(n)\leq c\cdot g(n)\ \ \ \ \forall\
-n>n_0\}$
+$O(g(n))=\{f(n):\exists c,n_{0}>0:0\leq f(n)\leq c\cdot g(n)\ \ \ \ \forall n>n_0\}$
 
 TIPI DI COMPLESSITÀ
 

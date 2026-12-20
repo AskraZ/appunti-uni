@@ -114,7 +114,10 @@ L'insieme $\{(x,y):(x,y)\in U\times U\wedge R(x,y)\}$ viene detto grafico della 
 
 Scriviamo indifferentemente $R(x,y)$ oppure $(x,y)\in R$.
 
-> 📝 **Esempio**$<$ su $\{1,2,3\}$ sarebbe $\{(1,2),(1,3),(2,3)\}$$>$ su $\{1,2,3\}$ sarebbe $\{(3,1),(3,2),(2,1)\}\$
+> 📝 **Esempio**
+>
+> $<$ su $\{1,2,3\}$ sarebbe $\{(1,2),(1,3),(2,3)\}$\
+> $>$ su $\{1,2,3\}$ sarebbe $\{(3,1),(3,2),(2,1)\}$
 
 ### Funzioni
 
