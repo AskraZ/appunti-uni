@@ -28,7 +28,13 @@ jobs:
       - name: Installa le dipendenze
         run: npm ci
       - name: Compila il sito
-        run: npx quartz build
+        run: |
+          set -o pipefail
+          if ! npx quartz build 2>&1 | tee build.log; then
+            # mostra l'errore anche come annotazione, leggibile senza login
+            grep -v -E 'LaTeX-incompatible|No character metrics|Unrecognized Unicode' build.log | tail -n 25 | while IFS= read -r l; do echo "::error::$l"; done
+            exit 1
+          fi
       - name: Carica il sito
         uses: actions/upload-pages-artifact@v3
         with:
