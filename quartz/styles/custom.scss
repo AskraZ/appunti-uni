@@ -437,3 +437,113 @@ body:not([data-slug="index"]) {
     }
   }
 }
+
+// ───────────────────────── Barra laterale (Materie) ─────────────────────────
+
+.explorer {
+  // titolo "Materie": etichetta piccola, come i titoli di sezione della home
+  button.desktop-explorer {
+    margin-top: 0.4rem;
+    h2 {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gray);
+    }
+    svg {
+      width: 12px;
+      color: var(--gray);
+    }
+  }
+
+  .explorer-content {
+    margin-top: 0.6rem;
+    padding-right: 0.4rem;
+
+    // righe delle materie
+    .folder-container {
+      padding: 0.2rem 0.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+      &:hover {
+        background: var(--highlight);
+      }
+      .folder-icon {
+        width: 14px;
+        height: 14px;
+        margin-right: 0.45rem;
+        color: var(--gray);
+      }
+      div > button span,
+      div > a {
+        color: var(--dark);
+        font-family: var(--bodyFont);
+        font-size: 0.9rem;
+        font-weight: 600;
+        line-height: 1.35rem;
+      }
+    }
+
+    .folder-outer.open > ul {
+      margin-top: 0.1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    // materia aperta: nome in colore
+    li:has(> .folder-outer.open) > .folder-container {
+      .folder-icon,
+      div > button span {
+        color: var(--secondary);
+      }
+    }
+
+    // note dentro una materia
+    // margini verticali solo da aperta, se no le materie chiuse restano distanziate
+    .folder-outer > ul {
+      margin: 0 0 0 1.05rem;
+      padding-left: 0.55rem;
+      border-left: 1px solid var(--lightgray);
+    }
+
+    ul li > a {
+      display: block;
+      padding: 0.22rem 0.55rem;
+      margin: 1px 0;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      line-height: 1.3;
+      opacity: 1;
+      color: var(--darkgray);
+      transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
+      &:hover {
+        background: var(--highlight);
+        color: var(--dark);
+      }
+      // pagina che stai leggendo
+      &.active {
+        background: color-mix(in srgb, var(--secondary) 16%, transparent);
+        color: var(--secondary);
+        font-weight: 600;
+      }
+    }
+
+    // note fuori dalle materie (es. "Note") con la stessa riga delle materie
+    .explorer-ul > li > a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--dark);
+      padding: 0.3rem 0.5rem 0.3rem 1.75rem;
+    }
+  }
+}
+
+// menu a scomparsa su telefono: un po' di margine ai lati
+@media all and ($mobile) {
+  .explorer .explorer-content {
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+  }
+}

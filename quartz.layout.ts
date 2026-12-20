@@ -14,6 +14,30 @@ export const sharedPageComponents: SharedLayout = {
   }),
 }
 
+// barra laterale: le materie come cartelle, la nota principale di ogni materia in cima
+const explorer = Component.Explorer({
+  title: "Materie",
+  folderClickBehavior: "collapse",
+  mapFn: (node) => {
+    if (node.isFolder) return
+    const segs = node.slug.split("/")
+    // la nota con lo stesso nome della cartella è la panoramica della materia
+    if (segs.length > 1 && segs[segs.length - 1] === segs[segs.length - 2]) {
+      node.displayName = "Panoramica"
+      return
+    }
+    // copie con lo stesso titolo (es. "Algoritmi (Appunti)"): mostra la parte tra parentesi
+    const extra = node.slugSegment.match(/\(([^)]+)\)$/)
+    if (extra && !node.displayName.includes("(")) node.displayName += " (" + extra[1] + ")"
+  },
+  sortFn: (a, b) => {
+    if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
+    if (a.displayName === "Panoramica") return -1
+    if (b.displayName === "Panoramica") return 1
+    return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" })
+  },
+})
+
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
@@ -38,7 +62,7 @@ export const defaultContentPageLayout: PageLayout = {
         { Component: Component.ReaderMode() },
       ],
     }),
-    Component.Explorer(),
+    explorer,
   ],
   right: [
     Component.Graph(),
@@ -62,7 +86,7 @@ export const defaultListPageLayout: PageLayout = {
         { Component: Component.Darkmode() },
       ],
     }),
-    Component.Explorer(),
+    explorer,
   ],
   right: [],
 }
