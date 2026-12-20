@@ -1,3 +1,228 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
-// put your custom CSS here!
+// ───────────────────────── Home (index) ─────────────────────────
+// Tutto qui sotto vale solo per la home: le note restano come sono.
+// Usa le variabili colore del tema, quindi funziona in chiaro e in scuro.
+
+body[data-slug="index"] {
+  // niente data/tempo di lettura e niente link a Notion in cima
+  .page-header .content-meta,
+  article > p:first-child:has(a.external) {
+    display: none;
+  }
+
+  .page-header .article-title {
+    font-size: 2.6rem;
+    letter-spacing: -0.02em;
+    margin: 1.5rem 0 0.75rem;
+    background: linear-gradient(90deg, var(--secondary), var(--tertiary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  article {
+    // griglia a 3 colonne: ogni blocco occupa tutta la riga,
+    // tranne le card delle materie che si mettono affiancate
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 0.8rem;
+    > * {
+      grid-column: 1 / -1;
+    }
+
+    // titoli di sezione: piccoli, discreti, in maiuscolo
+    h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      word-spacing: 0.25em;
+      color: var(--gray);
+      margin: 2.5rem 0 0.9rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--lightgray);
+    }
+
+    blockquote {
+      margin: 0;
+      border: none;
+      padding: 0;
+    }
+
+    // riquadro "Informatica · CFU · media" sotto il titolo
+    > blockquote:first-of-type {
+      padding: 0.9rem 1.2rem;
+      border-radius: 12px;
+      background: var(--highlight);
+      border: 1px solid var(--lightgray);
+      p {
+        margin: 0;
+        font-size: 1.05rem;
+      }
+    }
+
+    a.internal {
+      background: none;
+      padding: 0;
+      font-weight: 600;
+      &:hover {
+        color: var(--tertiary);
+      }
+    }
+
+    .table-container {
+      margin: 0;
+      > table {
+        margin: 0;
+        padding: 0;
+      }
+    }
+
+    // "Prossime date": la tabella diventa una fila di card
+    h2#-prossime-date + .table-container {
+      table,
+      tbody {
+        display: block;
+        width: 100%;
+        margin: 0;
+      }
+      thead {
+        display: none;
+      }
+      tbody {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 0.75rem;
+      }
+      tr {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+        padding: 0.9rem 1rem;
+        border: 1px solid var(--lightgray);
+        border-left: 4px solid var(--secondary);
+        border-radius: 10px;
+        transition:
+          transform 0.15s ease,
+          border-color 0.15s ease;
+        &:hover {
+          transform: translateY(-2px);
+          border-left-color: var(--tertiary);
+        }
+      }
+      td {
+        padding: 0;
+        border: none;
+        text-align: left;
+      }
+      td:nth-child(1) {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--secondary);
+      }
+      td:nth-child(3) {
+        font-size: 0.9rem;
+        color: var(--gray);
+      }
+    }
+
+    // "Materie": i tre riquadri affiancati come card
+    > h2#-materie ~ blockquote {
+      grid-column: auto;
+      align-self: start;
+      margin: 0 0 0.8rem;
+      padding: 1rem 1.1rem 0.6rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 12px;
+      > p:first-child {
+        margin: 0 0 0.6rem;
+        font-size: 0.95rem;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      li {
+        margin: 0 0 0.45rem;
+        font-size: 0.92rem;
+        color: var(--gray);
+        line-height: 1.35;
+      }
+      // sotto-note (Laboratorio, SD1-SD4, …) più piccole e rientrate
+      li ul {
+        margin: 0.2rem 0 0 0.2rem;
+        padding-left: 0.6rem;
+        border-left: 2px solid var(--lightgray);
+      }
+      li li {
+        font-size: 0.82rem;
+        margin-bottom: 0.15rem;
+        a.internal {
+          font-weight: 500;
+        }
+      }
+    }
+
+    // "Note": il link diventa un bottoncino
+    h2#-note + ul {
+      list-style: none;
+      padding: 0;
+      li a.internal {
+        display: inline-block;
+        padding: 0.35rem 0.9rem;
+        border: 1px solid var(--lightgray);
+        border-radius: 999px;
+      }
+    }
+
+    // "Esami": tabella pulita a tutta larghezza
+    h2[id$="-esami"] + .table-container {
+      border: 1px solid var(--lightgray);
+      border-radius: 12px;
+      overflow-x: auto;
+      table {
+        width: 100%;
+        margin: 0;
+        border-collapse: collapse;
+      }
+      th {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--gray);
+        background: var(--highlight);
+        border-bottom: 1px solid var(--lightgray);
+        padding: 0.6rem 0.9rem;
+        text-align: left;
+      }
+      td {
+        padding: 0.55rem 0.9rem;
+        border-bottom: 1px solid var(--lightgray);
+        font-size: 0.92rem;
+      }
+      tr:last-child td {
+        border-bottom: none;
+      }
+      tbody tr:hover {
+        background: var(--highlight);
+      }
+      td:nth-child(4) {
+        font-weight: 700;
+        color: var(--secondary);
+      }
+    }
+  }
+
+  // schermi stretti: le card delle materie una sotto l'altra
+  @media all and ($mobile) {
+    .page-header .article-title {
+      font-size: 2rem;
+    }
+    article > h2#-materie ~ blockquote {
+      grid-column: 1 / -1;
+    }
+  }
+}
